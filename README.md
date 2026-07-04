@@ -1,3 +1,3 @@
 # titanic-survival-predictor
 ML web app to predict Titanic survival
-https://iqra-mun-titanic-survival-predictor.streamlit.app
+https://titanic-survival-predictor-jm2pkoulxt3tmykkfafyqu.streamlit.app/
